@@ -1,8 +1,102 @@
 .menu{
   display: flex;
-  justify-content: space-around;
+  justify-content: space-evenly;
 }
 .menu a{
   text-decoration: none;
   color: rgb(29, 29, 29);
+
 }
+.hell{
+  color: rgb(37, 150, 190);
+  text-align: center;
+  
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.user-card-container{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 100%;
+  max-width: 1200px;
+  padding: 20px;
+}
+
+.user-card {
+  margin-top: 30px;
+  padding-bottom: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.user-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.user-card .info {
+  padding: 20px;
+}
+
+.user-card .info h2 {
+  margin: 0;
+  font-size: 1.5em;
+  color: #333;
+}
+
+.user-card .info p {
+  margin: 10px 0;
+  font-size: 0.9em;
+  color: #666;
+}
+
+.user-card .actions {
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 20px;
+  background-color: #f4f4f9;
+}
+
+.user-card .actions button {
+  border: none;
+  border-radius: 5px;
+  padding: 10px 15px;
+  font-size: 0.9em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.user-card .actions button.follow {
+  background-color: #007bff;
+  color: #fff;
+}
+
+.user-card .actions button.follow:hover {
+  background-color: #0056b3;
+}
+
+.user-card .actions button.message {
+  background-color: #28a745;
+  color: #fff;
+}
+
+.user-card .actions button.message:hover {
+  background-color: #1e7e34;
+}
+
